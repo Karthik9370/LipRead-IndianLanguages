@@ -1,0 +1,1 @@
+MOUTH_IDX = list(range(61, 88))  # Mediapipe face_mesh mouth landmarks
